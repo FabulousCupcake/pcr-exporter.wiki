@@ -9,7 +9,7 @@
 • [[Bluestacks|Proxy: Bluestacks]]  
 • [[Other Devices|Proxy: Other]]  
 
-**Plugins**
+**Plugins**  
 • [[Full Logger]]  
 • [[IV Extractor]]  
 • [[Armory Exporter]]  
