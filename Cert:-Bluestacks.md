@@ -13,7 +13,7 @@ To use the utility tool, you will need a _command prompt_ in `C:\Program Files\B
   
 You can either do this by:
 * navigating to said directory in file explorer, `Shift + Right-Click` and select `Open PowerShell window here`, or
-* by starting `cmd` or `powershell.exe`, and navigate to the directory with `cd "C:\Program Files\Bluestacks"`
+* hitting `Win+R` key and run `cmd` in it, and navigate to the directory with `cd "C:\Program Files\Bluestacks"`
 
 We then use the utility tool `HD-SslCertificateTool.exe` to install the certificate:
 
