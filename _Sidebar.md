@@ -8,7 +8,7 @@
 
 **Proxy Setup**  
 • [[Bluestacks|Proxy: Bluestacks]]  
-• [[Other Devices|Proxy: Other]]
+• [[Other Devices|Proxy: Other]]  
 • [[Why?|Proxy: Why]]
 
 **Extras / Technical**  
