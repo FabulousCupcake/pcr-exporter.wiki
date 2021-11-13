@@ -13,4 +13,5 @@
 • [[Armory Exporter]]  
 
 **Extras / Technical**  
+• [[FAQ]]  
 • [[Payload Decryption]]
