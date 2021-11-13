@@ -10,7 +10,7 @@ In this example, it is located at `C:\Users\fbcpck\Desktop\Priconne Exporter Fil
 
 ## Install the Root CA
 To use the utility tool, you will need a _command prompt_ in `C:\Program Files\Bluestacks` (your path may slightly differ).
-  
+
 You can either do this by:
 * navigating to said directory in file explorer, `Shift + Right-Click` and select `Open PowerShell window here`, or
 * hitting `Win+R` key and run `cmd` in it, and navigate to the directory with `cd "C:\Program Files\Bluestacks"`
