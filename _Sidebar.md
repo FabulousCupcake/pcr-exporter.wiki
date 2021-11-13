@@ -3,11 +3,13 @@
 
 **Root Certificate Installation**  
 • [[Bluestacks|Cert: Bluestacks]]  
-• [[Other Devices|Cert: Other]]
+• [[Other Devices|Cert: Other]]  
+• [[Why?|Cert: Why]]
 
 **Proxy Setup**  
 • [[Bluestacks|Proxy: Bluestacks]]  
 • [[Other Devices|Proxy: Other]]
+• [[Why?|Proxy: Why]]
 
-**Extras**  
-• [[Technical Explanation]]
+**Extras / Technical**  
+• [[Payload Decryption]]
