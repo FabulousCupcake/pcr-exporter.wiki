@@ -1,11 +1,11 @@
-Observation(s):
+**Observation(s):**
 - The payload sent and received by the game client is encrypted (again, on top of TLS!)
 - The encryption is a (very) flawed AES-CBC:
   - The 32 bytes AES key is included at the end of every payload
   - The initialization vector is based on device id and does not change for every request
   - The IV key is only used to XOR the first 16 bytes (the rest are not touched)
 
-This means that:
+**This means that:**
 - We can just perform AES/Rijndael decryption
 - We can recover the IV key by performing a [known plaintext attack][KPA].
 
