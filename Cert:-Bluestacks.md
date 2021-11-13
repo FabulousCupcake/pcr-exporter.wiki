@@ -12,7 +12,8 @@ In this example, it is located at `C:\Users\fbcpck\Desktop\Priconne Exporter Fil
 To use the utility tool, you will need a _command prompt_ or _powershell_ in `C:\Program Files\Bluestacks` (your path may slightly differ).
   
 You can either do this by navigating to said directory in file explorer, `Shift + Right-Click` and select `Open PowerShell window here`.  
-Or by starting `cmd` or `powershell.exe` in the run menu, and navigating manually with `cd "C:\Program Files\Bluestacks"`.
+
+Or by starting `cmd` or `powershell.exe` in the run menu, and navigating to the directory manually with `cd "C:\Program Files\Bluestacks"`.
 
 Inside, we need to use the utility tool `HD-SslCertificateTool.exe` to install the certificate:
 [[https://i.imgur.com/vKBtJ5a.png]]
