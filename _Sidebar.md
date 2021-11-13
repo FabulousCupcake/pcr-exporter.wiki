@@ -10,8 +10,6 @@
 • [[Other Devices|Proxy: Other]]  
 
 **Plugins**  
-• [[Full Logger]]  
-• [[IV Extractor]]  
 • [[Armory Exporter]]  
 
 **Extras / Technical**  
