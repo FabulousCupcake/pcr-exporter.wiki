@@ -9,7 +9,7 @@ _Note that the tool does not automatically start the proxy when launched; you ha
 In this example, it is located at `C:\Users\fbcpck\Desktop\Priconne Exporter Files\cert\ca.pem`.
 
 ## Install the Root CA
-To use the utility tool, you will need a _command prompt_ or _powershell_ in `C:\Program Files\Bluestacks` (your path may slightly differ).
+To use the utility tool, you will need a _command prompt_ in `C:\Program Files\Bluestacks` (your path may slightly differ).
   
 You can either do this by:
 * navigating to said directory in file explorer, `Shift + Right-Click` and select `Open PowerShell window here`, or
