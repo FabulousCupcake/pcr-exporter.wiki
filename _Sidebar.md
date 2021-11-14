@@ -11,6 +11,7 @@
 
 **Plugins**  
 • [[Armory Exporter]]  
+• [[Spreadsheet Exporter]]  
 
 **Extras / Technical**  
 • [[FAQ]]  
