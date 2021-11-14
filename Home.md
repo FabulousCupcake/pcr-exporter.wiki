@@ -1,1 +1,1 @@
-Welcome to the pcr-exporter wiki!
+Please check the sidebar for list of contents.
