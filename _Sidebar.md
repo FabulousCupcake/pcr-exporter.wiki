@@ -2,12 +2,12 @@
 • [[Installation]]  
 
 **Root Certificate Installation**  
-• [[Bluestacks|Cert: Bluestacks]]  
+• [[Bluestacks 4|Cert: Bluestacks 4]]  
 • [[iOS/iPadOS|Cert: iOS]]  
 • [[Other Devices|Cert: Other]]  
 
 **Proxy Setup**  
-• [[Bluestacks|Proxy: Bluestacks]]  
+• [[Bluestacks 4|Proxy: Bluestacks 4]]  
 • [[iOS/iPadOS|Proxy: iOS]]  
 • [[Other Devices|Proxy: Other]]  
 
