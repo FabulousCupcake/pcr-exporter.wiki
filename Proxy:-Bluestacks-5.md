@@ -21,3 +21,6 @@ We then use the utility tool `HD-Adb.exe` to set the proxy server Bluestacks sho
 
 .\HD-adb shell settings put global http_proxy 192.168.56.1:8080
 ```
+
+
+Credits to [@edliu2](https://github.com/edliu2) for finding this out!
