@@ -1,4 +1,5 @@
-Bluestacks 5 does not come with `HD-ConfigHttpProxy.exe` like Bluestacks 4 — but it's still relatively easy with `HD-adb.exe`
+Bluestacks 5 does not come with `HD-ConfigHttpProxy.exe` like Bluestacks 4.  
+Fortunately, it's still relatively easy with `HD-adb.exe`.
 
 ## Identifying the proper network
 With Bluestacks, it is very likely that you are running both Bluestacks and the proxy server in the same machine, therefore it does not really matter: just pick any of the IP Addresses listed on the top-left side of the tool and it should work.
