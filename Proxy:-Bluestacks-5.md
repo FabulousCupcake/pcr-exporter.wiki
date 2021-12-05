@@ -7,11 +7,11 @@ With Bluestacks, it is very likely that you are running both Bluestacks and the 
 
 
 ## Setting the proxy
-To use the utility tool, you will need a _command prompt_ in `C:\Program Files\Bluestacks` (your path may slightly differ).
+To use the utility tool, you will need a _command prompt_ in `C:\Program Files\Bluestacks_nxt` (your path may slightly differ).
 
 You can either do this by:
 * navigating to said directory in file explorer, `Shift + Right-Click` and select `Open PowerShell window here`, or
-* hitting `Win+R` key and run `cmd` in it, and navigate to the directory with `cd "C:\Program Files\Bluestacks"`
+* hitting `Win+R` key and run `cmd` in it, and navigate to the directory with `cd "C:\Program Files\Bluestacks_nxt"`
 
 We then use the utility tool `HD-Adb.exe` to set the proxy server Bluestacks should use:
 
