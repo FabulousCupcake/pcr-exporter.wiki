@@ -14,7 +14,7 @@ It's still possible to add a root CA, but it's a bit more convoluted.
 * Basically just the first line returned by the following command, and add `.0` as its file extension:  
   `openssl x509 -subject_hash_old -in mycert.pem`
 
-* If you do not have `openssl` available, you can try to use an [Web OpenSSL][5].
+* If you do not have `openssl` available, you can try to use a [Web OpenSSL][5].
 
 <details><summary>Alternatively: With Root Certificate Manager and BSTweaker</summary>
 
