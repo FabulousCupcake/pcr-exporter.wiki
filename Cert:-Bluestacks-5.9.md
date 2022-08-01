@@ -76,7 +76,7 @@ It's still possible to add a root CA, but it's a bit more convoluted.
     4. `chmod 644 a1b2c3d4.0`
 6. Unmount the device and shut down the VM
     1. `cd /`
-    2. `umount /dev/sdb1`
+    2. `umount /mnt/sdb1`
 
 ---
 
