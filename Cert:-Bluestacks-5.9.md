@@ -5,14 +5,26 @@ It's still possible to add a root CA, but it's a bit more convoluted.
 
 ## Pre-requisites
 - A root CA certificate – use PCR Exporter to generate one
-- [BSTweaker][1]
-- [Root Certificate Manager.apk][2]
 - [VirtualBox][3]
 - [Ubuntu][4]
 
 ## Steps
 
-### Obtaining hashed certificate name
+### 1. Obtaining hashed certificate name
+* Basically just the first line returned by the following line, and add `.0` as its file extension:  
+  `openssl x509 -subject_hash_old -in mycert.pem`
+
+* If you do not have `openssl` available, you can try to use an [Web OpenSSL][5].
+
+<details><summary>Alternatively: With Root Certificate Manager and BSTweaker</summary>
+
+#### Pre-requisites
+- A root CA certificate – use PCR Exporter to generate one
+- [BSTweaker][1]
+- [Root Certificate Manager.apk][2]
+
+#### Steps
+
 1. Root Bluestacks 5
     1. Enable ADB in BS5 settings page, reboot
     2. Shutdown BS5, hit `Unlock` button in BSTweaker to root the device
@@ -36,8 +48,11 @@ It's still possible to add a root CA, but it's a bit more convoluted.
     1. Hit `Unpatch` in BSTweaker
     2. Shut down the instance
     3. Hit `Lock` in BSTweaker
+</details>
 
-### Installing the root certificate
+---
+
+### 2. Installing the root certificate
 1. Install virtualbox and ubuntu
 2. Attach the `Root.vhd` file to the VM
     1. Navigate to `File > Virtual Media Manager` and hit `Add`
@@ -73,3 +88,4 @@ It should say that 157 certs are installed, not 156.
 [2]: https://m.apkpure.com/root-certificate-manager-root/net.jolivier.cert.Importer
 [3]: https://www.virtualbox.org/
 [4]: http://archive.ubuntu.com/ubuntu/dists/focal/main/installer-amd64/current/legacy-images/netboot/mini.iso
+[5]: https://www.cryptool.org/en/cto/openssl
