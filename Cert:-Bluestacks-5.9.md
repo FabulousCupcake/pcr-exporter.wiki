@@ -1,5 +1,5 @@
 In Bluestacks 5.9, the user and system certificate store are separate.  
-The previous method that worked in [[Bluestacks ≤5.7|Cert:-Bluestacks-≤5.7]] no longer works, as the system certificate store just resets itself once you added the certificate and reboot the instance to unroot the instance.
+The previous method that worked in [[Bluestacks ≤5.7|Cert:-Bluestacks-≤5.7]] no longer works, as the system certificate store just resets itself once you added the certificate and reboot to unroot the instance.
 
 It's still possible to add a root CA, but it's a bit more convoluted.
 
