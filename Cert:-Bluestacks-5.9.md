@@ -58,7 +58,7 @@ It's still possible to add a root CA, but it's a bit more convoluted.
     1. Check the ownership and permissions flag of the file you just added with `ls -lna`
     2. In my case, all the other files are owned by UID 1000, GID 1000, and permission flag 664 (`rw-rw-r--`), so
     3. `chown 1000:1000 a1b2c3d4.0`
-    4. `chmod 644 `a1b2c3d4.0`
+    4. `chmod 644 a1b2c3d4.0`
 6. Unmount the device and shut down the VM
     1. `cd /`
     2. `umount /dev/sdb1`
