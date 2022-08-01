@@ -3,7 +3,7 @@
 
 **Root Certificate Installation**  
 • [[Bluestacks 4|Cert: Bluestacks 4]]  
-• [[Bluestacks 5|Cert: Bluestacks 5]]  
+• [[Bluestacks 5|Cert:-Bluestacks-≤5.7]]  
 • [[iOS/iPadOS|Cert: iOS]]  
 • [[Other Devices|Cert: Other]]  
 
